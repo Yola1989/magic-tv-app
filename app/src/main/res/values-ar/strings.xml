@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAGIC TV</string>
+    <string name="brand_tagline">السينما، البث المباشر والمسلسلات — فين ما كنتي</string>
+    <string name="splash_initializing">جاري تجهيز تجربة المشاهدة ديالك…</string>
+
+    <string name="welcome_badge">جاهز للمشاهدة</string>
+    <string name="welcome_headline">مرحبا بك في MAGIC TV</string>
+    <string name="welcome_subtitle">مشغل IPTV سريع بتصميم سينمائي داكن، مخصص لهواتف أندرويد، التابليت، التلفاز الذكي وأجهزة TV Box.</string>
+
+    <string name="section_language">لغة التطبيق</string>
+    <string name="section_language_hint">بدّل مباشرة بين الإنجليزية، الفرنسية والعربية مع دعم كامل لاتجاه اليمين لليسار (RTL).</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="section_display_mode">وضع الواجهة</string>
+    <string name="section_display_mode_hint">جرب معاينة واجهة الهاتف باللمس وواجهة Android TV بالريموت على نفس الجهاز.</string>
+    <string name="mode_auto">تلقائي</string>
+    <string name="mode_mobile">هاتف</string>
+    <string name="mode_tv">Android TV</string>
+
+    <string name="device_detected_tv">تم التعرف على: Android TV / Leanback</string>
+    <string name="device_detected_tablet">تم التعرف على: تابليت / شاشة كبيرة</string>
+    <string name="device_detected_mobile">تم التعرف على: هاتف ذكي</string>
+    <string name="device_active_tv">الوضع المفعل: ريموت التلفاز (تحكم D-pad)</string>
+    <string name="device_active_mobile">الوضع المفعل: التحكم باللمس</string>
+
+    <string name="action_setup_guide">دليل الربط</string>
+    <string name="action_replay_splash">إعادة شاشة البداية</string>
+    <string name="action_about">حول التطبيق</string>
+    <string name="action_close">إغلاق</string>
+
+    <string name="section_capabilities">الوحدات الأساسية</string>
+    <string name="cap_xtream_title">Xtream Codes و M3U</string>
+    <string name="cap_xtream_desc">دخول حقيقي للبانيل برابط السيرفر واسم المستخدم وكلمة السر — أو لوائح M3U/M3U8.</string>
+    <string name="cap_live_title">البث المباشر و EPG</string>
+    <string name="cap_live_desc">حفظ الترتيب الأصلي للسيرفر، تنقل سريع بين القنوات، مفضلة وجدول البرامج.</string>
+    <string name="cap_vod_title">مكتبة الأفلام والمسلسلات</string>
+    <string name="cap_vod_desc">مواسم وحلقات كاملة، إكمال المشاهدة، وإمكانية ربط TMDB اختيارياً.</string>
+    <string name="cap_player_title">مشغل Media3 ExoPlayer</string>
+    <string name="cap_player_desc">تشغيل HLS و MPEG-TS و MP4 مع اختيار الترجمة والصوت وأبعاد الشاشة.</string>
+    <string name="cap_security_title">حفظ آمن ومشفر</string>
+    <string name="cap_security_desc">تخزين محلي مشفر للحسابات، بلا تسجيل لكلمات السر وبلا أي بيانات وهمية.</string>
+    <string name="cap_tv_title">جاهز للريموت كونترول</string>
+    <string name="cap_tv_desc">تحكم كامل بأزرار D-pad مع إطار تركيز مضيء وبانر خاص بـ Android TV.</string>
+
+    <string name="status_ready">جاهز</string>
+    <string name="status_next">المرحلة الجاية</string>
+    <string name="status_planned">مبرمج</string>
+
+    <string name="guide_title">كيفاش تربط البانيل ديالك</string>
+    <string name="guide_subtitle">ما كتحتاج حتى مفتاح API ديال قاعدة البيانات. استعمل فقط معلومات الحساب من البانيل ديالك.</string>
+    <string name="guide_xtream_heading">الخيار 1 · حساب Xtream Codes</string>
+    <string name="guide_xtream_body">دخل رابط السيرفر (DNS مع المنفذ)، اسم المستخدم وكلمة السر. التطبيق كيتصل مباشرة مع السيرفر وكيدعم عدة حسابات.</string>
+    <string name="guide_m3u_heading">الخيار 2 · رابط M3U / M3U8</string>
+    <string name="guide_m3u_body">حط رابط M3U أو M3U8 صحيح من مزود الخدمة ديالك باش تتحمل القنوات والتصنيفات.</string>
+    <string name="guide_tmdb_heading">اختياري · مفتاح TMDB API</string>
+    <string name="guide_tmdb_body">اختياري تماماً. بلا مفتاح TMDB غادي يخدم التطبيق بالصور والمعلومات اللي كيرسلها السيرفر ديالك.</string>
+    <string name="guide_security_note">ما تشاركش معلومات الدخول ديالك فالمحادثات. دخلهم غير فواجهة الدخول داخل تطبيق MAGIC TV.</string>
+
+    <string name="about_title">حول MAGIC TV</string>
+    <string name="about_package_label">معرّف الحزمة</string>
+    <string name="about_version_label">الإصدار</string>
+    <string name="about_default_lang_label">اللغة الافتراضية</string>
+    <string name="about_default_lang_value">الإنجليزية (مع الفرنسية والعربية RTL)</string>
+    <string name="about_leanback_label">بانر Android TV</string>
+    <string name="about_leanback_value">مفعّل (Leanback Launcher)</string>
+    <string name="about_direction_label">اتجاه النص</string>
+    <string name="about_direction_ltr">من اليسار لليمين (LTR)</string>
+    <string name="about_direction_rtl">من اليمين لليسار (RTL)</string>
+
+    <string name="tv_focus_hint">استعمل أسهم D-pad وزر OK للتنقل</string>
+    <string name="cd_magic_logo">شعار MAGIC TV</string>
+    <string name="cd_hero_background">خلفية MAGIC TV السينمائية</string>
+    <string name="cd_tv_banner">بانر تشغيل MAGIC TV على التلفاز</string>
+
+    <!-- المرحلة 2: الدخول، المزامنة وإدارة الحسابات -->
+    <string name="login_badge">ربط حساب IPTV</string>
+    <string name="login_title">ربط حساب IPTV ديالك</string>
+    <string name="login_subtitle">دخل معلومات Xtream Codes الحقيقية من البانيل ديالك أو حط رابط M3U/M3U8.</string>
+    <string name="tab_xtream">Xtream Codes</string>
+    <string name="tab_m3u">M3U / M3U8</string>
+    <string name="field_profile_name">اسم الحساب (اختياري)</string>
+    <string name="field_profile_hint">مثال: تلفاز الصالون</string>
+    <string name="field_server_url">رابط السيرفر</string>
+    <string name="field_server_hint">http://example.com:8080</string>
+    <string name="field_username">اسم المستخدم</string>
+    <string name="field_password">كلمة السر</string>
+    <string name="field_m3u_url">رابط اللائحة (M3U / M3U8)</string>
+    <string name="field_m3u_hint">http://example.com/playlist.m3u8</string>
+    <string name="action_show_password">إظهار كلمة السر</string>
+    <string name="action_hide_password">إخفاء كلمة السر</string>
+    <string name="toggle_remember_credentials">حفظ معلومات الدخول بتشفير</string>
+    <string name="toggle_auto_login">دخول تلقائي عند فتح التطبيق</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_add_account">إضافة حساب</string>
+    <string name="action_sync_now">تحديث الآن</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+    <string name="action_switch_account">تفعيل</string>
+    <string name="action_delete">حذف</string>
+
+    <string name="sync_authenticating">جاري التحقق من الحساب…</string>
+    <string name="sync_live_categories">جاري تحميل تصنيفات البث المباشر…</string>
+    <string name="sync_live_channels">جاري تحميل القنوات المباشرة…</string>
+    <string name="sync_movie_categories">جاري تحميل تصنيفات الأفلام…</string>
+    <string name="sync_movies">جاري تحميل مكتبة الأفلام…</string>
+    <string name="sync_series_categories">جاري تحميل تصنيفات المسلسلات…</string>
+    <string name="sync_series">جاري تحميل مكتبة المسلسلات…</string>
+    <string name="sync_downloading_playlist">جاري تحميل لائحة M3U…</string>
+    <string name="sync_saving_library">جاري حفظ البيانات فالجهاز…</string>
+
+    <string name="err_invalid_url">عافاك دخل رابط http:// أو https:// صحيح.</string>
+    <string name="err_empty_credentials">عافاك دخل اسم المستخدم وكلمة السر بجوج.</string>
+    <string name="err_invalid_credentials">معلومات الدخول غير صحيحة أو السيرفر مارجعش جواب مفهوم.</string>
+    <string name="err_account_expired">هاد الاشتراك ديال IPTV سالا (Expired).</string>
+    <string name="err_account_inactive">هاد الحساب غير مفعل أو موقوف.</string>
+    <string name="err_empty_playlist">ما لقينا حتى قناة أو فيلم خدام فهاد اللائحة.</string>
+    <string name="err_network_unreachable">تعذر الاتصال بالسيرفر. تأكد من الأنترنت ومن الرابط.</string>
+    <string name="err_timeout">انتهت مهلة الاتصال. السيرفر تعطّل فالجواب.</string>
+    <string name="err_ssl">فشل الاتصال الآمن SSL/TLS. تأكد من http أو https.</string>
+    <string name="err_missing_password">كلمة السر ما تحفظاتش لهادا الحساب. عاود دخلها بإضافة الحساب من جديد.</string>
+    <string name="err_http_code">السيرفر رجّع خطأ HTTP رقم %1$d.</string>
+    <string name="err_http_403">السيرفر رفض الاتصال (HTTP 403). تأكد من رابط السيرفر والمنفذ (مثلا :8080) ومعلومات الدخول. بعض البانيلات كتبلوكي أيضاً IP ديال المحاكي/VPN.</string>
+    <string name="action_try_demo">تجربة الوضع التجريبي (Demo)</string>
+    <string name="demo_mode_hint">إلى بلوكـا Cloudflare محاكي المتصفح، استعمل الوضع التجريبي باش تجرب القنوات وترتيب الباقات و EPG ببثوث تجريبية مفتوحة — أو خرج APK وجرب حسابك الحقيقي على هاتف/TV Box.</string>
+    <string name="err_unknown">فشل الاتصال. تأكد من المعلومات وعاود المحاولة.</string>
+
+    <string name="hub_connected_badge">حساب متصل</string>
+    <string name="hub_status_label">الحالة</string>
+    <string name="hub_expiry_label">تاريخ الانتهاء</string>
+    <string name="hub_expiry_unlimited">غير محدود / غير محدد</string>
+    <string name="hub_connections_label">الاتصالات</string>
+    <string name="hub_last_sync_label">آخر تحديث</string>
+    <string name="hub_live_categories">تصنيفات البث</string>
+    <string name="hub_live_channels">القنوات المباشرة</string>
+    <string name="hub_movies">الأفلام</string>
+    <string name="hub_series">المسلسلات</string>
+    <string name="hub_saved_accounts">الحسابات المحفوظة (%1$d)</string>
+    <string name="hub_active_pill">مفعل</string>
+    <string name="hub_type_xtream">Xtream</string>
+    <string name="hub_type_m3u">M3U</string>
+    <string name="hub_type_demo">تجريبي</string>
+    <string name="hub_next_stage_note">جميع الميزات واجدة: البث المباشر، ترتيب الباقات، دليل EPG، الأفلام والمسلسلات (مواسم وحلقات)، تحكم متقدم فالمشغّل وإعدادات محفوظة.</string>
+    <string name="hub_security_badge">مشفر محلياً</string>
+    <string name="delete_account_title">حذف الحساب؟</string>
+    <string name="delete_account_message">واش متأكد بغيتي تحيد %1$s مع القنوات والأفلام والمسلسلات المخزنة ديالو؟</string>
+    <string name="saved_accounts_quick">الحسابات المحفوظة</string>
+    <string name="action_paste">لصق</string>
+    <string name="action_clear">مسح</string>
+    <string name="msg_clipboard_empty">الحافظة خاوية. دير كوبي للرابط أولا ومن بعد ضغط على لصق.</string>
+    <string name="msg_link_pasted">تم لصق الرابط بنجاح.</string>
+    <string name="action_import_m3u_file">استيراد ملف .m3u</string>
+    <string name="msg_clipboard_hint">إلى كنتي كتجرب فالمحاكي داخل المتصفح، الكوبي ديال PC بعض المرات ما كيدوزش للأندرويد. تقدر تستورد ملف .m3u أو تجرب على هاتف / TV Box.</string>
+
+    <!-- المرحلة 3: الرئيسية، البث المباشر، ترتيب الباقات، EPG والمشغل -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_live">المباشر</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_accounts">الحسابات</string>
+
+    <string name="home_welcome_account">جاهز للمشاهدة على %1$s</string>
+    <string name="home_continue_watching">آخر قناة شاهدتها</string>
+    <string name="home_watch_now">شاهد الآن</string>
+    <string name="home_browse_live">فتح البث المباشر</string>
+    <string name="home_manage_bouquets">ترتيب الباقات</string>
+    <string name="home_refresh_epg">تحديث EPG</string>
+    <string name="home_top_bouquets">الباقات ديالك</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="home_favorites_row">القنوات المفضلة</string>
+    <string name="home_recent_row">المشاهدة مؤخراً</string>
+    <string name="home_library_overview">المكتبة المتزامنة</string>
+    <string name="home_stage4_badge">المرحلة 4</string>
+    <string name="home_stage4_hint">تصفح الأفلام والمسلسلات الكامل مع المواسم والحلقات وإكمال المشاهدة غادي يتحل فـ المرحلة 4.</string>
+    <string name="home_no_live_yet">ما كاين حتى قناة مباشرة محفوظة فهاد الحساب حالياً.</string>
+
+    <string name="live_title">البث المباشر</string>
+    <string name="live_filter_all">الكل</string>
+    <string name="live_filter_favorites">المفضلة</string>
+    <string name="live_filter_recent">الأخيرة</string>
+    <string name="live_search_hint">بحث فالقنوات…</string>
+    <string name="live_channels_count">%1$d قناة</string>
+    <string name="live_no_channels">ما لقينا حتى قناة مطابقة للبحث أو التصنيف.</string>
+    <string name="live_no_favorites">ما عندك حتى قناة مفضلة. ضغط على القلب فأي قناة باش تحفظها هنا.</string>
+    <string name="live_no_recent">القنوات اللي غتفرج فيها غادي تبان هنا تلقائياً.</string>
+    <string name="live_select_channel_prompt">اختار قناة باش يبدا البث المباشر</string>
+    <string name="live_playing_now">مباشر</string>
+
+    <string name="bouquet_manager_title">إدارة وترتيب الباقات</string>
+    <string name="bouquet_manager_subtitle">ثبّت الباقات المهمة بحال باقة المغرب الفوق، بدّل الترتيب بالأسهم أو خبّي الباقات اللي ما كتحتاجش. الترتيب كيبقى محفوظ حتى بعد التحديث.</string>
+    <string name="bouquet_search_hint">بحث فالباقات…</string>
+    <string name="bouquet_reset_order">إعادة الترتيب</string>
+    <string name="bouquet_pin">تثبيت الفوق</string>
+    <string name="bouquet_unpin">إلغاء التثبيت</string>
+    <string name="bouquet_move_up">طلّع الفوق</string>
+    <string name="bouquet_move_down">نزّل لتحت</string>
+    <string name="bouquet_hide">إخفاء الباقة</string>
+    <string name="bouquet_show">إظهار الباقة</string>
+    <string name="bouquet_badge_pinned">مثبتة</string>
+    <string name="bouquet_badge_hidden">مخفية</string>
+    <string name="bouquet_empty">ما لقينا حتى باقة.</string>
+    <string name="bouquet_done">تم</string>
+
+    <string name="epg_now_playing">الآن</string>
+    <string name="epg_up_next">بعد قليل</string>
+    <string name="epg_no_data">ما متوفرش دليل برامج EPG لهاد القناة.</string>
+    <string name="epg_loading">جاري تحديث دليل البرامج (XMLTV)…</string>
+    <string name="epg_updated">تم تحديث دليل البرامج (%1$d برنامج).</string>
+    <string name="epg_unavailable">دليل EPG ما متوفرش لهادا النوع من الحسابات (خاص بحسابات Xtream).</string>
+    <string name="epg_failed">تعذر تحميل دليل البرامج من السيرفر. عاود المحاولة لاحقاً.</string>
+
+    <string name="player_play">تشغيل</string>
+    <string name="player_pause">إيقاف مؤقت</string>
+    <string name="player_previous">القناة السابقة</string>
+    <string name="player_next">القناة التالية</string>
+    <string name="player_fullscreen">ملء الشاشة</string>
+    <string name="player_exit_fullscreen">خروج من ملء الشاشة</string>
+    <string name="player_favorite_add">إضافة للمفضلة</string>
+    <string name="player_favorite_remove">حذف من المفضلة</string>
+    <string name="player_buffering">جاري تحميل البث…</string>
+    <string name="player_error">تعذر تشغيل هاد القناة حالياً.</string>
+    <string name="player_retry">إعادة المحاولة</string>
+    <string name="player_close">إيقاف المشغل</string>
+
+    <string name="search_title">البحث فالمكتبة</string>
+    <string name="search_placeholder">قلب على قناة، فيلم أو مسلسل…</string>
+    <string name="search_prompt">كتب حرفين على الأقل باش تقلب فمكتبة السيرفر ديالك.</string>
+    <string name="search_section_live">القنوات المباشرة (%1$d)</string>
+    <string name="search_section_movies">الأفلام (%1$d)</string>
+    <string name="search_section_series">المسلسلات (%1$d)</string>
+    <string name="search_no_results">ما لقينا حتى نتيجة مطابقة لـ «%1$s».</string>
+
+    <!-- المرحلة 4: الأفلام والمسلسلات -->
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_series">المسلسلات</string>
+
+    <string name="movies_title">الأفلام</string>
+    <string name="movies_count">%1$d فيلم</string>
+    <string name="movies_search_hint">بحث فالأفلام…</string>
+    <string name="movies_empty">ما كاين حتى فيلم مطابق لهاد البحث أو التصنيف.</string>
+    <string name="movies_no_favorites">ما عندك حتى فيلم فالمفضلة حالياً.</string>
+    <string name="movies_no_recent">الأفلام اللي تفرجتي فيها غتبان هنا.</string>
+
+    <string name="series_title">المسلسلات</string>
+    <string name="series_count">%1$d مسلسل</string>
+    <string name="series_search_hint">بحث فالمسلسلات…</string>
+    <string name="series_empty">ما كاين حتى مسلسل مطابق لهاد البحث أو التصنيف.</string>
+    <string name="series_no_favorites">ما عندك حتى مسلسل فالمفضلة حالياً.</string>
+    <string name="series_no_recent">المسلسلات اللي تفرجتي فيها غتبان هنا.</string>
+
+    <string name="vod_play">تشغيل</string>
+    <string name="vod_resume">إكمال (%1$s)</string>
+    <string name="vod_play_from_start">من البداية</string>
+    <string name="vod_rewind_10">رجوع 10 ثوانٍ</string>
+    <string name="vod_forward_10">تقديم 10 ثوانٍ</string>
+    <string name="vod_play_next">الحلقة التالية</string>
+    <string name="vod_auto_next_in">الحلقة التالية خلال %1$dث…</string>
+    <string name="vod_cast_label">الممثلون</string>
+    <string name="vod_director_label">المخرج</string>
+    <string name="vod_genre_label">النوع</string>
+    <string name="vod_duration_label">المدة</string>
+    <string name="vod_no_episodes">ما رجّعش السيرفر حلقات لهاد المسلسل.</string>
+    <string name="vod_loading_details">جاري تحميل التفاصيل من السيرفر…</string>
+    <string name="vod_seasons_heading">المواسم والحلقات</string>
+    <string name="vod_season_label">الموسم %1$d</string>
+    <string name="vod_episode_label">ح%1$d</string>
+    <string name="vod_filter_all">الكل</string>
+    <string name="vod_back">رجوع</string>
+
+    <!-- المرحلة 5: تحكم متقدم فالمشغل -->
+    <string name="player_audio_tracks">مسار الصوت</string>
+    <string name="player_subtitles">الترجمة</string>
+    <string name="player_subtitles_off">بدون ترجمة</string>
+    <string name="player_no_tracks">ما كاين حتى مسار إضافي فهاد البث.</string>
+    <string name="player_aspect_fit">ملائم</string>
+    <string name="player_aspect_zoom">تكبير</string>
+    <string name="player_aspect_stretch">ملء كامل</string>
+    <string name="player_speed">السرعة</string>
+    <string name="player_reconnecting">إعادة الاتصال (%1$d/%2$d)…</string>
+
+    <!-- المرحلة 6: إعدادات المشغل، الكاش واللمسات الأخيرة -->
+    <string name="settings_player_title">إعدادات المشغّل</string>
+    <string name="settings_player_subtitle">كتتحفظ تلقائياً للبث المباشر والأفلام والمسلسلات.</string>
+    <string name="settings_default_aspect">قياس الشاشة الافتراضي</string>
+    <string name="settings_preferred_audio">لغة الصوت المفضلة</string>
+    <string name="settings_audio_auto">تلقائي</string>
+    <string name="settings_auto_next_title">تشغيل الحلقة التالية تلقائياً</string>
+    <string name="settings_auto_next_desc">كيبدا عداد تلقائي ملي تسالي الحلقة.</string>
+    <string name="settings_subtitles_title">تفعيل الترجمة تلقائياً</string>
+    <string name="settings_subtitles_desc">كيشغل مسار الترجمة إلا كان متوفر فالبث.</string>
+
+    <string name="settings_storage_title">التخزين والكاش</string>
+    <string name="settings_cache_size_label">كاش الصور المؤقت: %1$s</string>
+    <string name="action_clear_image_cache">مسح الصور</string>
+    <string name="action_clear_epg_cache">مسح EPG</string>
+    <string name="msg_image_cache_cleared">تم مسح كاش الصور بنجاح.</string>
+    <string name="msg_epg_cache_cleared">تم مسح كاش EPG. تقدر تحدّثو فـ أي وقت من المباشر.</string>
+    <string name="msg_cache_clear_failed">ما قدرناش نمسحو الكاش دابا.</string>
+
+    <string name="about_engine_label">محرك الفيديو</string>
+    <string name="about_engine_value">Media3 ExoPlayer 1.6.1 (HLS / TS / MP4)</string>
+    <string name="about_security_label">حماية الحسابات</string>
+    <string name="about_security_value">Android Keystore AES-256-GCM (بلا تسجيل)</string>
+    <string name="about_devices_label">الشاشات المدعومة</string>
+    <string name="about_devices_value">هاتف · تابليت · Android TV / Box</string>
+    <string name="player_volume">الصوت</string>
+    <string name="player_brightness">الإضاءة</string>
+    <string name="login_use_custom_server">استعمال رابط سيرفر آخر</string>
+    <string name="login_use_default_server">الرجوع لسيرفر MAGIC TV الافتراضي</string>
+    <string name="login_server_group_label">اختار السيرفر</string>
+    <string name="err_remote_config_unavailable">تعذر تحميل إعدادات السيرفر. تأكد من الأنترنت وعاود المحاولة، أو دخل رابط سيرفر يدوي.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MAGIC TV",
+  "description": "Professional IPTV player for Android phones, tablets, Smart TVs, and TV Boxes with Xtream Codes, M3U, ExoPlayer, EPG, and Arabic/French/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

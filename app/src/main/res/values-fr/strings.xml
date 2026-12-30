@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAGIC TV</string>
+    <string name="brand_tagline">Cinéma, TV en direct &amp; Séries — Partout</string>
+    <string name="splash_initializing">Préparation de votre espace streaming…</string>
+
+    <string name="welcome_badge">PRÊT POUR LE STREAMING</string>
+    <string name="welcome_headline">Bienvenue sur MAGIC TV</string>
+    <string name="welcome_subtitle">Un lecteur IPTV rapide au style cinéma sombre, conçu pour smartphones Android, tablettes, Smart TV et TV Box.</string>
+
+    <string name="section_language">Langue de l’application</string>
+    <string name="section_language_hint">Changez instantanément entre l’anglais, le français et l’arabe (avec mode RTL complet).</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="section_display_mode">Mode d’interface</string>
+    <string name="section_display_mode_hint">Prévisualisez les interfaces Mobile tactile et Android TV (télécommande) sur cet appareil.</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_mobile">Mobile</string>
+    <string name="mode_tv">Android TV</string>
+
+    <string name="device_detected_tv">Détecté : Android TV / Leanback</string>
+    <string name="device_detected_tablet">Détecté : Tablette / Grand écran</string>
+    <string name="device_detected_mobile">Détecté : Smartphone</string>
+    <string name="device_active_tv">Disposition active : Télécommande TV (Focus D-pad)</string>
+    <string name="device_active_mobile">Disposition active : Navigation tactile</string>
+
+    <string name="action_setup_guide">Guide de connexion</string>
+    <string name="action_replay_splash">Revoir le Splash</string>
+    <string name="action_about">À propos</string>
+    <string name="action_close">Fermer</string>
+
+    <string name="section_capabilities">Modules principaux</string>
+    <string name="cap_xtream_title">Xtream Codes &amp; M3U</string>
+    <string name="cap_xtream_desc">Connexion réelle au panel via URL, nom d’utilisateur et mot de passe — ou playlists M3U/M3U8.</string>
+    <string name="cap_live_title">Live TV &amp; EPG XMLTV</string>
+    <string name="cap_live_desc">Ordre original du serveur, zapping rapide, favoris et grille des programmes.</string>
+    <string name="cap_vod_title">Films &amp; Séries</string>
+    <string name="cap_vod_desc">Saisons, épisodes, reprise de lecture et enrichissement TMDB optionnel.</string>
+    <string name="cap_player_title">Media3 ExoPlayer</string>
+    <string name="cap_player_desc">Lecture HLS, MPEG-TS et MP4 avec sous-titres, pistes audio et format d’image.</string>
+    <string name="cap_security_title">Identifiants chiffrés</string>
+    <string name="cap_security_desc">Stockage local sécurisé, aucun mot de passe dans les journaux et zéro donnée fictive.</string>
+    <string name="cap_tv_title">Prêt pour télécommande</string>
+    <string name="cap_tv_desc">Navigation complète au D-pad avec anneau de focus lumineux et bannière Leanback.</string>
+
+    <string name="status_ready">Prêt</string>
+    <string name="status_next">Prochaine étape</string>
+    <string name="status_planned">Prévu</string>
+
+    <string name="guide_title">Connecter votre panel IPTV</string>
+    <string name="guide_subtitle">Aucune clé API de base de données n’est requise. Utilisez les accès créés dans votre panel.</string>
+    <string name="guide_xtream_heading">Option 1 · Compte Xtream Codes</string>
+    <string name="guide_xtream_body">Saisissez l’URL du serveur (DNS + port), le nom d’utilisateur et le mot de passe. MAGIC TV se connecte directement à votre panel et gère plusieurs comptes.</string>
+    <string name="guide_m3u_heading">Option 2 · Playlist M3U / M3U8</string>
+    <string name="guide_m3u_body">Collez un lien M3U ou M3U8 valide fourni par votre serveur pour charger vos chaînes et catégories.</string>
+    <string name="guide_tmdb_heading">Optionnel · Clé API TMDB</string>
+    <string name="guide_tmdb_body">Totalement optionnel. Sans clé TMDB, MAGIC TV affiche les affiches et informations fournies par votre serveur IPTV.</string>
+    <string name="guide_security_note">Ne partagez jamais vos identifiants dans un chat. Saisissez-les uniquement dans l’écran de connexion MAGIC TV.</string>
+
+    <string name="about_title">À propos de MAGIC TV</string>
+    <string name="about_package_label">Identifiant du paquet</string>
+    <string name="about_version_label">Version</string>
+    <string name="about_default_lang_label">Langue par défaut</string>
+    <string name="about_default_lang_value">Anglais (avec FR et AR RTL)</string>
+    <string name="about_leanback_label">Bannière Android TV</string>
+    <string name="about_leanback_value">Configurée (Lanceur Leanback)</string>
+    <string name="about_direction_label">Sens d’écriture</string>
+    <string name="about_direction_ltr">Gauche à droite (LTR)</string>
+    <string name="about_direction_rtl">Droite à gauche (RTL)</string>
+
+    <string name="tv_focus_hint">Utilisez les flèches D-pad et OK pour naviguer</string>
+    <string name="cd_magic_logo">Logo emblème MAGIC TV</string>
+    <string name="cd_hero_background">Arrière-plan cinéma MAGIC TV</string>
+    <string name="cd_tv_banner">Bannière lanceur Android TV MAGIC TV</string>
+
+    <!-- Étape 2 : Authentification, synchronisation et comptes -->
+    <string name="login_badge">CONNEXION IPTV</string>
+    <string name="login_title">Connecter votre compte IPTV</string>
+    <string name="login_subtitle">Saisissez vos vrais accès Xtream Codes depuis votre panel ou collez un lien M3U/M3U8.</string>
+    <string name="tab_xtream">Xtream Codes</string>
+    <string name="tab_m3u">M3U / M3U8</string>
+    <string name="field_profile_name">Nom du profil (optionnel)</string>
+    <string name="field_profile_hint">ex. TV Salon</string>
+    <string name="field_server_url">URL du serveur</string>
+    <string name="field_server_hint">http://example.com:8080</string>
+    <string name="field_username">Nom d’utilisateur</string>
+    <string name="field_password">Mot de passe</string>
+    <string name="field_m3u_url">URL de la playlist (M3U / M3U8)</string>
+    <string name="field_m3u_hint">http://example.com/playlist.m3u8</string>
+    <string name="action_show_password">Afficher le mot de passe</string>
+    <string name="action_hide_password">Masquer le mot de passe</string>
+    <string name="toggle_remember_credentials">Mémoriser en toute sécurité</string>
+    <string name="toggle_auto_login">Connexion automatique au démarrage</string>
+    <string name="action_connect">Connexion</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_add_account">Ajouter un compte</string>
+    <string name="action_sync_now">Synchroniser</string>
+    <string name="action_sign_out">Déconnexion</string>
+    <string name="action_switch_account">Activer</string>
+    <string name="action_delete">Supprimer</string>
+
+    <string name="sync_authenticating">Authentification auprès du panel…</string>
+    <string name="sync_live_categories">Chargement des catégories Live TV…</string>
+    <string name="sync_live_channels">Chargement des chaînes en direct…</string>
+    <string name="sync_movie_categories">Chargement des catégories de films…</string>
+    <string name="sync_movies">Chargement des films…</string>
+    <string name="sync_series_categories">Chargement des catégories de séries…</string>
+    <string name="sync_series">Chargement des séries…</string>
+    <string name="sync_downloading_playlist">Téléchargement de la playlist M3U…</string>
+    <string name="sync_saving_library">Enregistrement dans l’appareil…</string>
+
+    <string name="err_invalid_url">Veuillez saisir une URL http:// ou https:// valide.</string>
+    <string name="err_empty_credentials">Veuillez saisir votre nom d’utilisateur et mot de passe.</string>
+    <string name="err_invalid_credentials">Identifiants incorrects ou réponse du panel invalide.</string>
+    <string name="err_account_expired">Ce compte IPTV a expiré.</string>
+    <string name="err_account_inactive">Ce compte IPTV est inactif ou désactivé.</string>
+    <string name="err_empty_playlist">Aucune chaîne ou vidéo lisible trouvée dans cette playlist.</string>
+    <string name="err_network_unreachable">Impossible de joindre le serveur. Vérifiez votre connexion et l’URL.</string>
+    <string name="err_timeout">Délai dépassé. Le serveur IPTV met trop de temps à répondre.</string>
+    <string name="err_ssl">Échec SSL/TLS. Vérifiez l’URL du serveur (http ou https).</string>
+    <string name="err_missing_password">Mot de passe non enregistré. Ajoutez à nouveau le compte pour le saisir.</string>
+    <string name="err_http_code">Le serveur a renvoyé l’erreur HTTP %1$d.</string>
+    <string name="err_http_403">Accès refusé par le serveur (HTTP 403). Vérifiez le port de l’URL (ex. :8080) et vos identifiants. Certains panels bloquent aussi les IP d’émulateur.</string>
+    <string name="action_try_demo">Essayer le mode Démo</string>
+    <string name="demo_mode_hint">Si Cloudflare bloque l’IP de l’émulateur, utilisez le mode Démo pour tester Live TV, le tri des bouquets et l’EPG avec des flux publics — ou exportez l’APK pour tester votre vrai panel.</string>
+    <string name="err_unknown">Échec de la connexion. Vérifiez vos informations et réessayez.</string>
+
+    <string name="hub_connected_badge">COMPTE CONNECTÉ</string>
+    <string name="hub_status_label">Statut</string>
+    <string name="hub_expiry_label">Date d’expiration</string>
+    <string name="hub_expiry_unlimited">Illimité / Non indiqué</string>
+    <string name="hub_connections_label">Connexions</string>
+    <string name="hub_last_sync_label">Dernière sync</string>
+    <string name="hub_live_categories">Catégories Live</string>
+    <string name="hub_live_channels">Chaînes Live</string>
+    <string name="hub_movies">Films</string>
+    <string name="hub_series">Séries</string>
+    <string name="hub_saved_accounts">Comptes enregistrés (%1$d)</string>
+    <string name="hub_active_pill">Actif</string>
+    <string name="hub_type_xtream">Xtream</string>
+    <string name="hub_type_m3u">M3U</string>
+    <string name="hub_type_demo">Démo</string>
+    <string name="hub_next_stage_note">Toutes les fonctions sont prêtes : Live TV, tri des bouquets, EPG XMLTV, Films, Séries (saisons &amp; épisodes), contrôles ExoPlayer avancés et préférences sauvegardées.</string>
+    <string name="hub_security_badge">Chiffré localement</string>
+    <string name="delete_account_title">Supprimer le compte ?</string>
+    <string name="delete_account_message">Supprimer %1$s et ses chaînes, films et séries mis en cache ?</string>
+    <string name="saved_accounts_quick">Comptes enregistrés</string>
+    <string name="action_paste">Coller</string>
+    <string name="action_clear">Effacer</string>
+    <string name="msg_clipboard_empty">Le presse-papiers est vide. Copiez d’abord votre lien puis appuyez sur Coller.</string>
+    <string name="msg_link_pasted">Lien collé avec succès.</string>
+    <string name="action_import_m3u_file">Importer fichier .m3u</string>
+    <string name="msg_clipboard_hint">Sur un émulateur navigateur, le presse-papiers du PC peut ne pas se synchroniser avec Android. Importez un fichier .m3u ou testez sur téléphone/TV Box.</string>
+
+    <!-- Étape 3 : Accueil, Live TV, Gestionnaire de bouquets, EPG & Lecteur -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_live">Live TV</string>
+    <string name="nav_search">Recherche</string>
+    <string name="nav_accounts">Comptes</string>
+
+    <string name="home_welcome_account">Prêt à regarder sur %1$s</string>
+    <string name="home_continue_watching">Dernière chaîne regardée</string>
+    <string name="home_watch_now">Regarder</string>
+    <string name="home_browse_live">Ouvrir Live TV</string>
+    <string name="home_manage_bouquets">Trier bouquets</string>
+    <string name="home_refresh_epg">Actualiser EPG</string>
+    <string name="home_top_bouquets">Vos bouquets Live</string>
+    <string name="home_see_all">Tout voir</string>
+    <string name="home_favorites_row">Chaînes favorites</string>
+    <string name="home_recent_row">Regardées récemment</string>
+    <string name="home_library_overview">Bibliothèque synchronisée</string>
+    <string name="home_stage4_badge">Étape 4</string>
+    <string name="home_stage4_hint">La navigation complète Films &amp; Séries avec saisons, épisodes et reprise sera disponible à l’étape 4.</string>
+    <string name="home_no_live_yet">Aucune chaîne en direct synchronisée sur ce compte.</string>
+
+    <string name="live_title">Live TV</string>
+    <string name="live_filter_all">Toutes</string>
+    <string name="live_filter_favorites">Favoris</string>
+    <string name="live_filter_recent">Récentes</string>
+    <string name="live_search_hint">Rechercher une chaîne…</string>
+    <string name="live_channels_count">%1$d chaînes</string>
+    <string name="live_no_channels">Aucune chaîne ne correspond à votre filtre.</string>
+    <string name="live_no_favorites">Aucune chaîne favorite. Touchez le cœur sur une chaîne pour l’ajouter.</string>
+    <string name="live_no_recent">Les chaînes regardées apparaîtront ici automatiquement.</string>
+    <string name="live_select_channel_prompt">Sélectionnez une chaîne pour lancer la lecture</string>
+    <string name="live_playing_now">DIRECT</string>
+
+    <string name="bouquet_manager_title">Gérer et trier les bouquets</string>
+    <string name="bouquet_manager_subtitle">Épinglez vos bouquets favoris en haut, réorganisez avec les flèches ou masquez les groupes inutiles. Votre ordre est conservé après chaque synchronisation.</string>
+    <string name="bouquet_search_hint">Rechercher un bouquet…</string>
+    <string name="bouquet_reset_order">Réinitialiser</string>
+    <string name="bouquet_pin">Épingler en haut</string>
+    <string name="bouquet_unpin">Désépingler</string>
+    <string name="bouquet_move_up">Monter</string>
+    <string name="bouquet_move_down">Descendre</string>
+    <string name="bouquet_hide">Masquer le bouquet</string>
+    <string name="bouquet_show">Afficher le bouquet</string>
+    <string name="bouquet_badge_pinned">Épinglé</string>
+    <string name="bouquet_badge_hidden">Masqué</string>
+    <string name="bouquet_empty">Aucun bouquet trouvé.</string>
+    <string name="bouquet_done">Terminé</string>
+
+    <string name="epg_now_playing">En cours</string>
+    <string name="epg_up_next">À suivre</string>
+    <string name="epg_no_data">Aucun guide EPG disponible pour cette chaîne.</string>
+    <string name="epg_loading">Mise à jour du guide TV (XMLTV)…</string>
+    <string name="epg_updated">Guide TV mis à jour (%1$d programmes).</string>
+    <string name="epg_unavailable">EPG indisponible pour ce type de compte (requiert Xtream).</string>
+    <string name="epg_failed">Impossible de charger l’EPG depuis le serveur. Réessayez.</string>
+
+    <string name="player_play">Lire</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Chaîne précédente</string>
+    <string name="player_next">Chaîne suivante</string>
+    <string name="player_fullscreen">Plein écran</string>
+    <string name="player_exit_fullscreen">Quitter le plein écran</string>
+    <string name="player_favorite_add">Ajouter aux favoris</string>
+    <string name="player_favorite_remove">Retirer des favoris</string>
+    <string name="player_buffering">Chargement du flux…</string>
+    <string name="player_error">Impossible de lire ce flux actuellement.</string>
+    <string name="player_retry">Réessayer</string>
+    <string name="player_close">Arrêter le lecteur</string>
+
+    <string name="search_title">Rechercher</string>
+    <string name="search_placeholder">Chercher une chaîne, un film ou une série…</string>
+    <string name="search_prompt">Saisissez au moins 2 caractères pour chercher dans votre bibliothèque.</string>
+    <string name="search_section_live">Chaînes Live (%1$d)</string>
+    <string name="search_section_movies">Films (%1$d)</string>
+    <string name="search_section_series">Séries (%1$d)</string>
+    <string name="search_no_results">Aucun résultat trouvé pour « %1$s ».</string>
+
+    <!-- Étape 4 : Films & Séries -->
+    <string name="nav_movies">Films</string>
+    <string name="nav_series">Séries</string>
+
+    <string name="movies_title">Films</string>
+    <string name="movies_count">%1$d films</string>
+    <string name="movies_search_hint">Rechercher un film…</string>
+    <string name="movies_empty">Aucun film ne correspond à ce filtre.</string>
+    <string name="movies_no_favorites">Aucun film favori pour l’instant.</string>
+    <string name="movies_no_recent">Les films regardés apparaîtront ici.</string>
+
+    <string name="series_title">Séries</string>
+    <string name="series_count">%1$d séries</string>
+    <string name="series_search_hint">Rechercher une série…</string>
+    <string name="series_empty">Aucune série ne correspond à ce filtre.</string>
+    <string name="series_no_favorites">Aucune série favorite pour l’instant.</string>
+    <string name="series_no_recent">Les séries regardées apparaîtront ici.</string>
+
+    <string name="vod_play">Lire</string>
+    <string name="vod_resume">Reprendre (%1$s)</string>
+    <string name="vod_play_from_start">Recommencer</string>
+    <string name="vod_rewind_10">Reculer de 10 secondes</string>
+    <string name="vod_forward_10">Avancer de 10 secondes</string>
+    <string name="vod_play_next">Épisode suivant</string>
+    <string name="vod_auto_next_in">Épisode suivant dans %1$ds…</string>
+    <string name="vod_cast_label">Casting</string>
+    <string name="vod_director_label">Réalisateur</string>
+    <string name="vod_genre_label">Genre</string>
+    <string name="vod_duration_label">Durée</string>
+    <string name="vod_no_episodes">Aucun épisode renvoyé par le serveur pour cette série.</string>
+    <string name="vod_loading_details">Chargement des détails…</string>
+    <string name="vod_seasons_heading">Saisons &amp; Épisodes</string>
+    <string name="vod_season_label">Saison %1$d</string>
+    <string name="vod_episode_label">E%1$d</string>
+    <string name="vod_filter_all">Tout</string>
+    <string name="vod_back">Retour</string>
+
+    <!-- Étape 5 : Contrôles ExoPlayer avancés -->
+    <string name="player_audio_tracks">Piste audio</string>
+    <string name="player_subtitles">Sous-titres</string>
+    <string name="player_subtitles_off">Désactivés</string>
+    <string name="player_no_tracks">Aucune piste supplémentaire disponible.</string>
+    <string name="player_aspect_fit">Ajuster</string>
+    <string name="player_aspect_zoom">Recadrer</string>
+    <string name="player_aspect_stretch">Étirer</string>
+    <string name="player_speed">Vitesse</string>
+    <string name="player_reconnecting">Reconnexion (%1$d/%2$d)…</string>
+
+    <!-- Étape 6 : Préférences du lecteur, cache et finitions -->
+    <string name="settings_player_title">Paramètres du lecteur</string>
+    <string name="settings_player_subtitle">Enregistrés automatiquement pour Live TV, Films et Séries.</string>
+    <string name="settings_default_aspect">Format d’image par défaut</string>
+    <string name="settings_preferred_audio">Langue audio préférée</string>
+    <string name="settings_audio_auto">Auto</string>
+    <string name="settings_auto_next_title">Épisode suivant automatique</string>
+    <string name="settings_auto_next_desc">Lance un compte à rebours à la fin d’un épisode.</string>
+    <string name="settings_subtitles_title">Sous-titres activés par défaut</string>
+    <string name="settings_subtitles_desc">Active automatiquement les sous-titres intégrés si disponibles.</string>
+
+    <string name="settings_storage_title">Stockage et cache</string>
+    <string name="settings_cache_size_label">Cache d’images temporaire : %1$s</string>
+    <string name="action_clear_image_cache">Vider images</string>
+    <string name="action_clear_epg_cache">Vider EPG</string>
+    <string name="msg_image_cache_cleared">Cache d’images vidé avec succès.</string>
+    <string name="msg_epg_cache_cleared">Cache EPG vidé. Actualisez depuis Live TV.</string>
+    <string name="msg_cache_clear_failed">Impossible de vider le cache pour le moment.</string>
+
+    <string name="about_engine_label">Moteur vidéo</string>
+    <string name="about_engine_value">Media3 ExoPlayer 1.6.1 (HLS / TS / MP4)</string>
+    <string name="about_security_label">Sécurité des accès</string>
+    <string name="about_security_value">Android Keystore AES-256-GCM (Sans journaux)</string>
+    <string name="about_devices_label">Écrans compatibles</string>
+    <string name="about_devices_value">Smartphone · Tablette · Android TV / Box</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_brightness">Luminosité</string>
+    <string name="login_use_custom_server">Utiliser une URL serveur personnalisée</string>
+    <string name="login_use_default_server">Utiliser le serveur MAGIC TV par défaut</string>
+    <string name="login_server_group_label">Choisir le serveur</string>
+    <string name="err_remote_config_unavailable">Impossible de charger la configuration du serveur. Vérifiez votre connexion Internet ou saisissez une URL serveur personnalisée.</string>
+</resources>
